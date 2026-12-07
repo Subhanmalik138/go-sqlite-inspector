@@ -1,0 +1,10 @@
+# Built binary
+/sqlite-inspect
+
+# Go build cache artifacts
+*.test
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
